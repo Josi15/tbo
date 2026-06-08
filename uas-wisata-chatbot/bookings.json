@@ -1,0 +1,92 @@
+[
+  {
+    "id": 26212,
+    "type": "hotel",
+    "destination": "Bali",
+    "qty": 2,
+    "nights": 1,
+    "unit_price": 350000,
+    "total": 700000,
+    "timestamp": "2026-06-06T03:26:13.005487"
+  },
+  {
+    "id": 51151,
+    "type": "tour",
+    "destination": "Yogyakarta",
+    "qty": 3,
+    "nights": 0,
+    "unit_price": 500000,
+    "total": 1500000,
+    "timestamp": "2026-06-06T03:26:13.013526"
+  },
+  {
+    "id": 67056,
+    "type": "hotel",
+    "destination": "Bali",
+    "qty": 2,
+    "nights": 1,
+    "unit_price": 350000,
+    "total": 700000,
+    "timestamp": "2026-06-06T03:27:17.321739"
+  },
+  {
+    "id": 77374,
+    "type": "tour",
+    "destination": "Yogyakarta",
+    "qty": 3,
+    "nights": 0,
+    "unit_price": 500000,
+    "total": 1500000,
+    "timestamp": "2026-06-06T03:27:17.323674"
+  },
+  {
+    "id": 91647,
+    "type": "hotel",
+    "destination": "Bali",
+    "qty": 2,
+    "nights": 1,
+    "unit_price": 350000,
+    "total": 700000,
+    "timestamp": "2026-06-06T03:29:00.862539"
+  },
+  {
+    "id": 48322,
+    "type": "tour",
+    "destination": "Yogyakarta",
+    "qty": 3,
+    "nights": 0,
+    "unit_price": 500000,
+    "total": 1500000,
+    "timestamp": "2026-06-06T03:29:00.863748"
+  },
+  {
+    "id": 49600,
+    "type": "hotel",
+    "destination": "Bali",
+    "qty": 2,
+    "nights": 1,
+    "unit_price": 350000,
+    "total": 700000,
+    "timestamp": "2026-06-06T03:31:01.280509"
+  },
+  {
+    "id": 85030,
+    "type": "tour",
+    "destination": "Yogyakarta",
+    "qty": 3,
+    "nights": 0,
+    "unit_price": 500000,
+    "total": 1500000,
+    "timestamp": "2026-06-06T03:31:01.289069"
+  },
+  {
+    "id": 52046,
+    "type": "hotel",
+    "destination": "Raja Ampat",
+    "qty": 5,
+    "nights": 5,
+    "unit_price": 350000,
+    "total": 8750000,
+    "timestamp": "2026-06-08T12:04:08.813583"
+  }
+]
